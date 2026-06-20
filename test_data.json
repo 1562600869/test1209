@@ -1,0 +1,59 @@
+{
+  "crews": [
+    {
+      "crew_id": "C001",
+      "name": "王船长",
+      "role": "船长",
+      "license": "有效",
+      "phone": "13800138000"
+    },
+    {
+      "crew_id": "C002",
+      "name": "李水手",
+      "role": "服务员",
+      "license": "过期",
+      "phone": "13800138001"
+    },
+    {
+      "crew_id": "C003",
+      "name": "张轮机长",
+      "role": "轮机员",
+      "license": "有效",
+      "phone": "13800000003"
+    }
+  ],
+  "schedules": [
+    {
+      "crew_id": "C001",
+      "date": "2024-03-20",
+      "shift": "上午班"
+    },
+    {
+      "crew_id": "C001",
+      "date": "2024-03-21",
+      "shift": "全天班"
+    },
+    {
+      "crew_id": "C003",
+      "date": "2024-03-20",
+      "shift": "上午班"
+    }
+  ],
+  "trips": [
+    {
+      "date": "2024-03-20",
+      "shift": "上午班",
+      "passengers": 45
+    },
+    {
+      "date": "2024-03-20",
+      "shift": "下午班",
+      "passengers": 38
+    },
+    {
+      "date": "2024-03-21",
+      "shift": "全天班",
+      "passengers": 60
+    }
+  ]
+}
